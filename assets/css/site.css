@@ -513,28 +513,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .breakdown p { font-size: 14.5px; color: var(--muted); }
 
 /* Simple per-project compositions */
-.media-device { width: min(52%, 260px); filter: drop-shadow(0 30px 40px rgba(0,0,0,.18)); }
-.media-device.wide { width: min(86%, 520px); }
+.project-visual > .phone { width: min(78%, 208px); }
 .media-pair { display: flex; align-items: center; gap: clamp(12px, 3vw, 32px); padding: 32px; }
 .media-pair .phone { width: clamp(110px, 14vw, 170px); }
-
-/* Step list visual (REYNAV) */
-.steps-visual {
-  list-style: none; margin: 0; padding: 32px 24px 72px;
-  width: min(100%, 420px); display: grid; gap: 10px;
-}
-.steps-visual li {
-  display: grid; grid-template-columns: auto 1fr; column-gap: 12px; row-gap: 2px; align-items: baseline;
-  padding: 14px 16px; border-radius: var(--radius-sm);
-  background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow-md);
-}
-.steps-visual .n { grid-row: span 2; font-family: var(--mono); font-size: 12px; color: var(--accent); }
-.steps-visual strong { font-size: 15px; font-weight: 600; letter-spacing: -0.01em; }
-.steps-visual small { color: var(--muted); font-size: 13px; line-height: 1.45; }
-.steps-visual li:nth-child(2) { margin-left: 18px; }
-.steps-visual li:nth-child(3) { margin-left: 36px; }
-.steps-visual li:nth-child(4) { margin-left: 54px; }
-@media (max-width: 520px) { .steps-visual li:nth-child(n) { margin-left: 0; } }
 
 /* Mini architecture inside cards */
 .mini-flow {
@@ -546,6 +527,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   padding: 5px 9px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border);
 }
 .mini-flow em { font-style: normal; color: var(--accent); }
+@media (max-width: 380px) {
+  :is(.browser, .phone) + .mini-flow { gap: 3px; font-size: 10px; }
+  :is(.browser, .phone) + .mini-flow span { padding: 4px 5px; }
+}
 
 /* Websites row */
 .sites { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 32px); }
