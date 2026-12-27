@@ -1,614 +1,451 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mayank Pratap Singh — React Native &amp; Full-Stack Developer | IoT · AI Web</title>
-  <meta name="description" content="React Native and full-stack developer building mobile apps for BLE and IoT devices and AI web platforms. Software Developer at Avik TechnoSoft, building REYNAV; previously Application Lead at SlimIOT Technologies.">
-  <meta name="author" content="Mayank Pratap Singh">
-  <link rel="canonical" href="https://iammayankpratapsingh.github.io/">
-  <meta name="theme-color" content="#fafaf8">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mayank Pratap Singh — React Native &amp; Full-Stack Developer | IoT · AI Web</title>
+    <meta
+      name="description"
+      content="React Native and full-stack developer building mobile apps for BLE and IoT devices and AI web platforms. Software Developer at Avik TechnoSoft, building REYNAV; previously Application Lead at SlimIOT Technologies."
+    />
+    <meta name="author" content="Mayank Pratap Singh" />
+    <link rel="canonical" href="https://iammayankpratapsingh.github.io/" />
+    <meta name="theme-color" content="#ffffff" />
 
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Mayank Pratap Singh">
-  <meta property="og:title" content="Mayank Pratap Singh — React Native &amp; Full-Stack Developer | IoT · AI Web">
-  <meta property="og:description" content="Production mobile apps for BLE and IoT devices, AI web platforms built on Next.js and Gemini, and the backends behind them.">
-  <meta property="og:url" content="https://iammayankpratapsingh.github.io/">
-  <meta property="og:image" content="https://iammayankpratapsingh.github.io/assets/og.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Mayank Pratap Singh — React Native &amp; Full-Stack Developer | IoT · AI Web">
-  <meta name="twitter:description" content="Production mobile apps for BLE and IoT devices, AI web platforms built on Next.js and Gemini, and the backends behind them.">
-  <meta name="twitter:image" content="https://iammayankpratapsingh.github.io/assets/og.png">
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mayank Pratap Singh" />
+    <meta
+      property="og:title"
+      content="Mayank Pratap Singh — React Native &amp; Full-Stack Developer | IoT · AI Web"
+    />
+    <meta
+      property="og:description"
+      content="Production mobile apps for BLE and IoT devices, AI web platforms built on Next.js and Gemini, and the backends behind them."
+    />
+    <meta property="og:url" content="https://iammayankpratapsingh.github.io/" />
+    <meta property="og:image" content="https://iammayankpratapsingh.github.io/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Mayank Pratap Singh — React Native &amp; Full-Stack Developer | IoT · AI Web"
+    />
+    <meta
+      name="twitter:description"
+      content="Production mobile apps for BLE and IoT devices, AI web platforms built on Next.js and Gemini, and the backends behind them."
+    />
+    <meta name="twitter:image" content="https://iammayankpratapsingh.github.io/assets/og.png" />
 
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="favicon-32x32.png" sizes="32x32" type="image/png">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon-32x32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="assets/css/site.css?v=20261119">
-  <link rel="preload" as="image" href="assets/img/site-slimiot.webp" type="image/webp">
-
-  <script>
-    (function () {
-      var t;
-      try { t = localStorage.getItem("theme"); } catch (e) {}
-      if (t !== "light" && t !== "dark") t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-      document.documentElement.setAttribute("data-theme", t);
-      document.documentElement.classList.add("js");
-    })();
-  </script>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Mayank Pratap Singh",
-    "url": "https://iammayankpratapsingh.github.io/",
-    "jobTitle": "Software Developer",
-    "worksFor": { "@type": "Organization", "name": "Avik TechnoSoft (P) Ltd" },
-    "email": "mailto:mayankpratapsingh137@gmail.com",
-    "alumniOf": [
-      { "@type": "CollegeOrUniversity", "name": "NIET Greater Noida" },
-      { "@type": "CollegeOrUniversity", "name": "Gurukula Kangri Vishwavidyalaya" }
-    ],
-    "knowsAbout": ["React Native", "Next.js", "React", "Node.js", "Supabase", "MongoDB", "Gemini", "MQTT", "Bluetooth Low Energy", "WebSockets", "IoT"],
-    "sameAs": ["https://github.com/iammayankpratapsingh", "https://www.linkedin.com/in/iammayankpratapsingh/"]
-  }
-  </script>
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <!-- ================= Navigation ================= -->
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="#top" aria-label="Mayank Pratap Singh — home">
-        <span class="brand-mark" aria-hidden="true">M</span>
-        <span>MAYANK</span>
-      </a>
-      <nav aria-label="Primary">
-        <div class="nav-links" id="nav-links">
-          <a href="#work">Work</a>
-          <a href="#experience">Experience</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
-          <a class="btn btn-primary nav-mobile-only" href="#contact">Let’s work together</a>
-        </div>
+    <link rel="stylesheet" href="assets/css/portfolio.css" />
+    <link rel="preload" as="image" href="assets/img/mayank-portrait.webp" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mayank Pratap Singh",
+        "url": "https://iammayankpratapsingh.github.io/",
+        "jobTitle": "Software Developer",
+        "worksFor": { "@type": "Organization", "name": "Avik TechnoSoft (P) Ltd" },
+        "email": "mailto:mayankpratapsingh137@gmail.com",
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "NIET Greater Noida" },
+          { "@type": "CollegeOrUniversity", "name": "Gurukula Kangri Vishwavidyalaya" }
+        ],
+        "knowsAbout": [
+          "React Native",
+          "Next.js",
+          "React",
+          "Node.js",
+          "Supabase",
+          "MongoDB",
+          "Gemini",
+          "MQTT",
+          "Bluetooth Low Energy",
+          "WebSockets",
+          "IoT"
+        ],
+        "sameAs": [
+          "https://github.com/iammayankpratapsingh",
+          "https://www.linkedin.com/in/iammayankpratapsingh/"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div class="grain"></div>
+    <div class="sbar" id="sbar"></div>
+    <div class="cur" id="cur"></div>
+    <div class="curd" id="curd"></div>
+    <header class="hd">
+      <a class="brand" href="#home"><b>M</b>Mayank Pratap Singh</a>
+      <nav class="nav" id="nav">
+        <span class="pill" id="pill"></span><a href="#home" data-t="home" class="on">Home</a
+        ><a href="#work" data-t="work">Work</a><a href="#idea" data-t="idea">Experience</a
+        ><a href="#idea" data-t="skills" id="nsk">Skills</a><a href="#people" data-t="people">Services</a
+        ><a href="#contact" data-t="contact">Contact</a>
       </nav>
-      <div class="nav-actions">
-        <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme">
-          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-        </button>
-        <a class="btn btn-primary btn-sm nav-cta" href="#contact">Let’s work together</a>
-        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
-          <span class="bars" aria-hidden="true"><span></span><span></span></span>
-        </button>
-      </div>
+      <a class="cta" href="#contact"><i></i>Let’s talk</a>
+      <button class="mb" id="mb" aria-controls="mm" aria-expanded="false">Menu</button>
+    </header>
+    <div class="mm" id="mm">
+      <a href="#home">Home</a><a href="#work">Work</a><a href="#idea">Experience</a><a href="#msk">Skills</a
+      ><a href="#people">Services</a><a href="#contact">Contact</a>
     </div>
-  </header>
 
-  <main id="main">
-    <!-- ================= Hero ================= -->
-    <section class="hero" id="top">
-      <div class="container hero-grid">
-        <div>
-          <p class="hero-status reveal">
-            <span class="pulse" aria-hidden="true"></span>
-            <span><strong>Software Developer</strong> at Avik TechnoSoft</span>
+    <main>
+      <section id="home">
+        <div class="stk">
+          <div class="bw" id="bw" aria-hidden="true"></div>
+          <img
+            class="pt"
+            id="pt"
+            src="assets/img/mayank-portrait.webp"
+            alt="Mayank Pratap Singh, eyes closed, looking up"
+          />
+          <div class="scr mono"><span></span>Scroll</div>
+          <div class="hlay" id="hlay">
+            <div class="hcl hin" style="--hd: 0.25s">
+              <h1>I build mobile &amp; web apps.<br /><span>I connect them to devices.</span></h1>
+              <div class="hav"><i></i>Software Developer · Avik TechnoSoft</div>
+            </div>
+            <div class="hst hin" style="--hd: 0.45s">
+              <div><b>4</b><small>apps shipped</small></div>
+              <div><b>2</b><small>hospitals</small></div>
+              <div><b>4</b><small>merged PRs</small></div>
+            </div>
+            <div class="hch hin c1" style="--hd: 0.6s"><i>✦</i>React Native</div>
+            <div class="hch hin c2" style="--hd: 0.75s"><i class="g"></i>Open to work</div>
+            <div class="hch hin c3" style="--hd: 0.9s"><i>★</i>Full-stack &amp; IoT</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="mob" id="mwork"><div class="sec"></div></div>
+      <section id="work" data-wv="4">
+        <div class="stk">
+          <div id="ww">
+            <h2 class="wh" id="wh">Selected work</h2>
+            <p class="wsub">
+              Mobile apps, connected devices and AI platforms.<span>Scroll · or tap a project</span>
+            </p>
+            <div class="pk" id="pk"></div>
+            <div class="wc" id="wc"></div>
+            <div class="wn" id="wn"></div>
+          </div>
+        </div>
+      </section>
+      <section id="idea">
+        <div class="stk">
+          <div class="dial" id="dial"><svg viewBox="-110 -110 220 220" id="dsvg"></svg></div>
+          <div id="icos"></div>
+          <div class="skh" id="skh"><span>My toolkit</span>what I build with.</div>
+          <div class="ctr" id="ctr">
+            <h2 id="ct1">Mobile, web &amp; IoT.</h2>
+            <div class="tinfo" id="tinfo">
+              <img alt="" /><small class="mono"></small>
+              <h3></h3>
+              <p></p>
+              <em></em>
+            </div>
+          </div>
+          <div class="node" id="node">
+            <b><img src="assets/img/mayank-portrait.webp" alt="" /></b>
+          </div>
+          <div class="xh" id="xh"><span>My experience</span>Where I’ve worked, and what I shipped.</div>
+          <div class="xp" id="xp">
+            <svg class="xcs" id="xcs"></svg>
+            <div class="xbbs" id="xbbs"></div>
+            <div class="xnd" id="xnd">
+              <span class="dr"></span><span class="gd"></span
+              ><span class="lg"><img src="assets/img/mayank-portrait.webp" alt="Mayank" /></span>
+            </div>
+            <div class="xcw" id="xcw"></div>
+            <button class="xar" id="xar" aria-label="Next role">›</button>
+            <div class="xcnt mono" id="xcnt"></div>
+            <div class="xbar"><i id="xbar"></i></div>
+          </div>
+        </div>
+      </section>
+      <div class="mob" id="mxp"><div class="sec"></div></div>
+      <div class="mob" id="msk"><div class="sec"></div></div>
+      <section id="people">
+        <div class="stk">
+          <div class="pmh">
+            <h2>What I build<br /><span>for teams and founders.</span></h2>
+            <p class="pmsub">From device pairing to cloud deployment.</p>
+          </div>
+          <div class="pmap" id="pmap"><svg id="pmsvg" viewBox="0 0 1000 480"></svg></div>
+          <div id="pcards"></div>
+        </div>
+      </section>
+      <section id="about" class="details">
+        <h2>About me</h2>
+        <div class="prose reveal">
+          <p>
+            I’m Mayank, a React Native and full-stack developer with 1+ years of experience building mobile,
+            web and cloud applications. I’m a <strong>Software Developer at Avik TechnoSoft</strong>, building
+            REYNAV, an AI growth platform for local businesses.
           </p>
-          <h1 class="reveal" style="--d:80ms">I build mobile, web &amp; IoT products <span class="soft">that solve real-world problems.</span></h1>
-          <p class="hero-lede reveal" style="--d:160ms">
-            React Native and full-stack developer with <strong>4 production apps</strong> for BLE and IoT devices, now building <strong>REYNAV</strong>, an AI growth platform for local businesses on Next.js and Gemini.
+          <p>
+            Before that I was <strong>Application Lead at SlimIOT Technologies</strong>, where I shipped 4
+            healthcare and wearable apps with BLE, MQTT and REST APIs: the apps, dashboards and backends that
+            make device data <strong>reliable and useful</strong>. I also contribute to open source, with
+            merged PRs in react-native-ble-manager and the official Pebble app.
           </p>
-          <div class="oss reveal" style="--d:200ms" aria-labelledby="oss-title">
-            <div class="oss-head">
-              <p class="oss-title" id="oss-title">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg>
-                Open source
+        </div>
+        <dl class="facts reveal">
+          <div class="fact full">
+            <dt>Certifications</dt>
+            <dd>
+              Data Structures &amp; Algorithms with Java · React.js · Cloud Computing · MongoDB Data Modeling
+            </dd>
+          </div>
+          <div class="fact full">
+            <dt>AI-assisted dev</dt>
+            <dd>Cursor · Claude Code · Google Antigravity · ChatGPT</dd>
+          </div>
+          <div class="fact full">
+            <dt>Also</dt>
+            <dd>Coordinated a technical event with 500+ participants</dd>
+          </div>
+        </dl>
+        <details>
+          <summary>Open source</summary>
+          <p>
+            <a
+              href="https://github.com/innoveit/react-native-ble-manager/pulls?q=is%3Apr+is%3Amerged+author%3Aiammayankpratapsingh"
+              >react-native-ble-manager ↗</a
+            >
+            · 3 merged PRs: iOS race fix, native log levels, Android manufacturer data (merged)
+          </p>
+          <p>
+            <a href="https://github.com/coredevices/mobileapp/pull/452">Pebble App ↗</a> · Fixed Android
+            multi-file picking (merged)
+          </p>
+          <p>
+            <a href="https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/7819">Rocket.Chat ↗</a> ·
+            Native back button resize after Dynamic Type change (review)
+          </p>
+        </details>
+        <details>
+          <summary>Technology</summary>
+          <div class="tech-group">
+            <h3>Mobile</h3>
+            <ul>
+              <li>React Native</li>
+              <li>Expo</li>
+              <li>TypeScript</li>
+              <li>JavaScript</li>
+              <li>Redux</li>
+              <li>Android</li>
+            </ul>
+          </div>
+          <div class="tech-group">
+            <h3>Web &amp; backend</h3>
+            <ul>
+              <li>Next.js</li>
+              <li>React</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>REST APIs</li>
+              <li>HTML &amp; CSS</li>
+            </ul>
+          </div>
+          <div class="tech-group">
+            <h3>Data</h3>
+            <ul>
+              <li>Supabase</li>
+              <li>MongoDB</li>
+              <li>MySQL</li>
+            </ul>
+          </div>
+          <div class="tech-group">
+            <h3>AI &amp; APIs</h3>
+            <ul>
+              <li>Gemini (Vertex AI)</li>
+              <li>Google Business Profile API</li>
+              <li>DataForSEO</li>
+              <li>Square</li>
+              <li>Fresha</li>
+              <li>SMS &amp; WhatsApp</li>
+            </ul>
+          </div>
+          <div class="tech-group">
+            <h3>Connected systems</h3>
+            <ul>
+              <li>BLE / GATT</li>
+              <li>MQTT</li>
+              <li>WebSockets</li>
+              <li>Device provisioning</li>
+              <li>nRF9161</li>
+            </ul>
+          </div>
+          <div class="tech-group">
+            <h3>Deployment &amp; tools</h3>
+            <ul>
+              <li>Vercel</li>
+              <li>Google Cloud</li>
+              <li>Linux</li>
+              <li>Linode</li>
+              <li>Nginx</li>
+              <li>PM2</li>
+              <li>Git</li>
+              <li>Postman</li>
+              <li>C</li>
+              <li>Python</li>
+            </ul>
+          </div>
+        </details>
+        <details>
+          <summary>How I work</summary>
+          <ol>
+            <li class="step reveal">
+              <span class="n">01</span>
+              <h3>Understand</h3>
+              <p>
+                The product, the users and the constraints, including any device the app needs to talk to.
               </p>
-              <a class="oss-all" href="https://github.com/pulls?q=author%3Aiammayankpratapsingh+is%3Apr+is%3Apublic" target="_blank" rel="noopener noreferrer">All PRs <span aria-hidden="true">→</span></a>
-            </div>
-            <ul class="oss-cards" data-oss-merged></ul>
-            <ul class="oss-review" data-oss-review></ul>
-            <!-- Open-source PRs. Add new ones here; status is "merged" (card) or "review" (muted line). -->
-            <script type="application/json" id="oss-data">
-              [
-                {
-                  "repo": "react-native-ble-manager",
-                  "context": "200K+ monthly downloads",
-                  "summary": "3 merged PRs: iOS race fix, native log levels, Android manufacturer data",
-                  "pr": "1441 #1443 #1450",
-                  "url": "https://github.com/innoveit/react-native-ble-manager/pulls?q=is%3Apr+is%3Amerged+author%3Aiammayankpratapsingh",
-                  "status": "merged"
-                },
-                {
-                  "repo": "Pebble App",
-                  "context": "Official app · 50K+ downloads",
-                  "summary": "Fixed Android multi-file picking",
-                  "pr": 452,
-                  "url": "https://github.com/coredevices/mobileapp/pull/452",
-                  "status": "merged"
-                },
-                {
-                  "repo": "Rocket.Chat",
-                  "summary": "Native back button resize after Dynamic Type change",
-                  "pr": 7819,
-                  "url": "https://github.com/RocketChat/Rocket.Chat.ReactNative/pull/7819",
-                  "status": "review"
-                }
-              ]
-            </script>
+            </li>
+            <li class="step reveal" style="--d: 80ms">
+              <span class="n">02</span>
+              <h3>Plan</h3>
+              <p>Architecture, data flow, user flows and a delivery plan you can follow.</p>
+            </li>
+            <li class="step reveal" style="--d: 160ms">
+              <span class="n">03</span>
+              <h3>Build</h3>
+              <p>Develop, integrate and test in small, visible increments.</p>
+            </li>
+            <li class="step reveal" style="--d: 240ms">
+              <span class="n">04</span>
+              <h3>Launch</h3>
+              <p>Deploy, monitor and keep improving after release.</p>
+            </li>
+          </ol>
+        </details>
+      </section>
+      <section id="contact">
+        <div class="stk">
+          <div class="cav" id="cav">
+            <img src="assets/img/mayank-portrait.webp" alt="Mayank Pratap Singh" /><i></i>
           </div>
-          <div class="hero-ctas reveal" style="--d:240ms">
-            <a class="btn btn-primary" href="#work">View my work
-              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-            </a>
-            <a class="btn" href="https://drive.google.com/uc?export=download&amp;id=1r7MKGL0CUaSrvBSCrwn0fp562exzR_Bg" target="_blank" rel="noopener">
-              <svg class="arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
-              Download résumé
-            </a>
-            <a class="btn btn-ghost" href="#contact">Let’s work together</a>
+
+          <h2 class="ch" id="ch">Have a product idea?<span class="g2">Let’s build it.</span></h2>
+          <div class="cbt" id="cbt">
+            <a class="btn k" href="mailto:mayankpratapsingh137@gmail.com"
+              >Email Mayank
+              <svg
+                viewBox="0 0 16 16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              >
+                <path d="M3 8h10M9 4l4 4-4 4" /></svg></a
+            ><a class="btn o" href="#contact-form">Send a message</a>
+          </div>
+          <p class="cp" id="cp">
+            Based in India. Open to software engineering roles and selected freelance projects.
+          </p>
+          <div class="cso" id="cso">
+            <a href="https://www.linkedin.com/in/iammayankpratapsingh/">LinkedIn</a
+            ><a href="https://github.com/iammayankpratapsingh">GitHub</a
+            ><a href="assets/Mayank_Pratap_Singh_Resume.pdf">Résumé</a>
           </div>
         </div>
-
-        <!-- Real product assets: slimiot.com, the Dozemate app and the SlimTrack app -->
-        <div class="collage reveal" style="--d:200ms" aria-label="Products I've built: the SlimIOT website, the Dozemate sleep app and the SlimTrack tracking app" role="img">
-          <div class="browser">
-            <div class="browser-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">slimiot.com</span><span class="spacer"></span></div>
-            <img src="assets/img/site-slimiot.webp" width="1600" height="1000" alt="">
+      </section>
+      <div class="mob" id="mct"></div>
+      <div class="message">
+        <form class="form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <h3>Send a quick message</h3>
+          <input type="hidden" name="access_key" value="e4c761aa-5fad-4357-884d-6737fd5a92e9" />
+          <input type="hidden" name="subject" value="New message from iammayankpratapsingh.github.io" />
+          <input type="hidden" name="from_name" value="Portfolio contact form" />
+          <input
+            type="checkbox"
+            name="botcheck"
+            class="hp"
+            tabindex="-1"
+            autocomplete="off"
+            aria-hidden="true"
+          />
+          <div class="row">
+            <div class="field">
+              <label for="f-name">Name</label
+              ><input id="f-name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label
+              ><input id="f-email" name="email" type="email" autocomplete="email" required />
+            </div>
           </div>
-          <div class="phone">
-            <img src="assets/img/dozemate-screen-night.webp" width="630" height="1400" alt="">
+          <div class="field">
+            <label for="f-msg">What are you building, or hiring for?</label
+            ><textarea
+              id="f-msg"
+              name="message"
+              required
+              placeholder="A few lines about the product, timeline or role"
+            ></textarea>
           </div>
-          <div class="phone back">
-            <img src="assets/img/slimtrack-screen-geofence.webp" width="720" height="1600" alt="">
+          <button class="btn btn-accent" type="submit">
+            Send message
+            <svg
+              class="arrow"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </main>
+    <footer>
+      <div class="fg">
+        <div>
+          <div class="fm">
+            <a href="mailto:mayankpratapsingh137@gmail.com">mayankpratapsingh137@gmail.com</a
+            ><small>India · <span id="clk"></span> local time</small>
           </div>
-          <span class="label l1"><i></i>Mobile · React Native</span>
-          <span class="label l2"><i></i>Web</span>
-          <span class="label l3"><i></i>IoT · BLE / MQTT</span>
+        </div>
+        <div>
+          <h6>Work</h6>
+          <a href="https://reynav.io/">REYNAV</a><a href="work/dozemate.html">Dozemate</a
+          ><a href="work/plawat.html">Plawat</a><a href="work/slimtrack.html">SlimTrack</a
+          ><a href="work/stethopod.html">Stethopod</a>
+        </div>
+        <div>
+          <h6>Elsewhere</h6>
+          <a href="https://www.linkedin.com/in/iammayankpratapsingh/">LinkedIn</a
+          ><a href="https://github.com/iammayankpratapsingh">GitHub</a
+          ><a href="assets/Mayank_Pratap_Singh_Resume.pdf">Résumé</a
+          ><a href="https://dozemate.com">Dozemate website</a>
+        </div>
+        <div>
+          <h6>Contact</h6>
+          <a href="mailto:mayankpratapsingh137@gmail.com">Email</a
+          ><a href="tel:+918433277137">+91 84332 77137</a><a href="#contact-form">Message</a
+          ><a href="#about">About me</a><a href="#home">Back to top ↑</a>
         </div>
       </div>
-    </section>
-
-    <!-- ================= Credibility strip ================= -->
-    <section class="stack-strip" aria-label="Technologies behind my work">
-      <div class="container">
-        <p class="lead">Technologies behind my work</p>
-        <ul>
-          <li>React Native</li>
-          <li>Next.js</li>
-          <li>TypeScript</li>
-          <li>Node.js</li>
-          <li>Supabase</li>
-          <li>Gemini AI</li>
-          <li>BLE</li>
-          <li>MQTT</li>
-        </ul>
+      <div class="fbig" id="fbig"></div>
+      <div class="fbt">
+        <span>© 2026 Mayank Pratap Singh</span>
       </div>
-    </section>
-
-    <!-- ================= Proof strip ================= -->
-    <section class="proof-wrap" aria-label="Experience at a glance">
-      <div class="container">
-        <div class="proof reveal">
-          <div class="proof-item"><strong>4</strong><span>Production apps shipped</span><small>Dozemate, Plawat, SlimTrack and Stethopod on Google Play and the App Store</small></div>
-          <div class="proof-item"><strong>2</strong><span>Hospitals using Dozemate</span><small>Patient sleep monitoring, with 2 more hospitals in the pipeline</small></div>
-          <div class="proof-item"><strong>4</strong><span>Merged open-source PRs</span><small>react-native-ble-manager (200K+ monthly downloads) and the Pebble app</small></div>
-          <div class="proof-item"><strong>AI + web</strong><span>REYNAV, live in pilot</span><small>Next.js, Supabase and Gemini, running with 2 local businesses</small></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= Selected work ================= -->
-    <section class="section" id="work" data-spy>
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Selected work</span>
-          <h2>Apps and systems built for real-world products.</h2>
-          <p>An AI web platform at Avik TechnoSoft, and four device apps from SlimIOT Technologies, where the hardware teams made the devices and I built the software people use with them.</p>
-        </div>
-
-        <div class="work-list">
-          <!-- 01 REYNAV -->
-          <article class="project reveal">
-            <div class="project-visual">
-              <div class="browser media">
-                <div class="browser-bar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="url">reynav.io</span><span class="spacer"></span></div>
-                <img src="assets/img/reynav-hero.webp" width="1440" height="900" loading="lazy" alt="REYNAV homepage showing an illustrated shopping street and the headline “More Visibility. More Bookings. More Revenue.”">
-              </div>
-              <div class="mini-flow" aria-hidden="true"><span>Next.js</span><em>→</em><span>Supabase</span><em>→</em><span>Gemini</span><em>→</em><span>Vercel</span></div>
-            </div>
-            <div class="project-body">
-              <p class="project-index"><span>01 — Current</span><span class="kind">AI growth platform</span></p>
-              <h3><a href="https://reynav.io/" target="_blank" rel="noopener">REYNAV</a></h3>
-              <p class="desc">An AI platform that helps local businesses get more customers. Live in a pilot with a salon and a software company.</p>
-              <ul class="contrib">
-                <li>Business scan of online presence that shows owners where and why they need to improve</li>
-                <li>Gemini-generated growth plans, weekly progress emails and SMS / WhatsApp campaigns</li>
-                <li>Booking integrations with Square and Fresha; full-stack on Next.js, Supabase and Vercel</li>
-              </ul>
-              <div class="project-foot">
-                <div class="tags"><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">Gemini (Vertex AI)</span><span class="tag">Vercel</span></div>
-                <a class="link-arrow" href="https://reynav.io/" target="_blank" rel="noopener">Visit reynav.io
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 02 Dozemate — featured -->
-          <article class="project featured reveal">
-            <div class="project-visual">
-              <div class="featured-media media">
-                <div class="phone side"><img src="assets/img/dozemate-screen-health.webp" width="360" height="715" loading="lazy" alt="Dozemate app: My Health screen with heart rate, HRV and stress tiles"></div>
-                <div class="phone mid"><img src="assets/img/dozemate-screen-night.webp" width="630" height="1400" loading="lazy" alt="Dozemate app: night detail with sleep score and hypnogram"></div>
-                <div class="phone side"><img src="assets/img/dozemate-screen-trends.webp" width="630" height="1400" loading="lazy" alt="Dozemate app: restlessness trends across nights"></div>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="featured-intro">
-                <p class="project-index"><span>02 — Featured</span><span class="kind">IoT sleep monitoring platform</span></p>
-                <h3><a href="work/dozemate.html">Dozemate</a></h3>
-                <p class="subtitle">The app and dashboards that turn a night of sensor data into a sleep report.</p>
-                <div class="tags"><span class="tag">React Native</span><span class="tag">BLE</span><span class="tag">Cloud sync</span><span class="tag">Data viz</span></div>
-                <div class="project-foot">
-                  <a class="link-arrow" href="work/dozemate.html">Read the case study
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-                  </a>
-                </div>
-              </div>
-              <div class="breakdown">
-                <div><h4>The challenge</h4><p>8 health metrics, including heart rate, HRV, respiration, movement and stress, have to travel from a BLE device to the phone and on to the cloud, intact, with fresh readings every 6 seconds.</p></div>
-                <div><h4>My contribution</h4><p>Built the real-time device-to-app sync pipeline, the sleep-stage and wellness-trend dashboards, and cloud-synced historical analytics.</p></div>
-                <div class="wide"><h4>Architecture</h4>
-                  <p class="chain" aria-label="Sensor to BLE to mobile app to cloud to analytics"><span>Sensor</span><i>→ BLE →</i><span>Mobile app</span><i>→</i><span>Cloud backend</span><i>→</i><span>Sleep analytics</span></p>
-                </div>
-                <div class="wide"><h4>Outcome</h4><p>Deployed for patient monitoring in 2 hospitals (JR Hospital, Greater Noida and a cancer hospital in Mathura), with 2 more in the pipeline. The app is on Google Play, and I also built the marketing site at dozemate.com.</p></div>
-              </div>
-            </div>
-          </article>
-
-          <!-- 03 Plawat -->
-          <article class="project reveal">
-            <div class="project-visual">
-              <div class="media media-pair">
-                <div class="phone"><img src="assets/img/plawat-screen-today.webp" width="540" height="1200" loading="lazy" alt="Plawat app: Today dashboard with health tiles and live vitals"></div>
-                <div class="phone"><img src="assets/img/plawat-screen-posture.webp" width="540" height="1200" loading="lazy" alt="Plawat app: live posture screen"></div>
-              </div>
-              <div class="mini-flow" aria-hidden="true"><span>Smart band</span><em>→ BLE →</em><span>App</span><em>→</em><span>Cloud</span></div>
-            </div>
-            <div class="project-body">
-              <p class="project-index"><span>03</span><span class="kind">Connected smart band app</span></p>
-              <h3><a href="work/plawat.html">Plawat Smart Band</a></h3>
-              <p class="desc">A mobile experience for a connected smart band, built to handle many bands per account.</p>
-              <ul class="contrib">
-                <li>BLE pairing, device provisioning and cloud sync across multiple paired devices</li>
-                <li>Real-time health dashboards and custom alerts for abnormal readings</li>
-                <li>Multi-device architecture with account-level data aggregation</li>
-              </ul>
-              <div class="project-foot">
-                <div class="tags"><span class="tag">React Native</span><span class="tag">BLE</span><span class="tag">Cloud sync</span></div>
-                <a class="link-arrow" href="work/plawat.html">Read the case study
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 04 SlimTrack — featured -->
-          <article class="project featured reveal">
-            <div class="project-visual">
-              <div class="featured-media media">
-                <div class="phone side"><img src="assets/img/slimtrack-screen-home.webp" width="720" height="1600" loading="lazy" alt="SlimTrack app: home dashboard with device status, live map and environmental sensors"></div>
-                <div class="phone mid"><img src="assets/img/slimtrack-screen-geofence.webp" width="720" height="1600" loading="lazy" alt="SlimTrack app: live tracking with geofence setup"></div>
-                <div class="phone side"><img src="assets/img/slimtrack-screen-route.webp" width="720" height="1600" loading="lazy" alt="SlimTrack app: route history with trip distance and duration"></div>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="featured-intro">
-                <p class="project-index"><span>04 — Featured</span><span class="kind">GPS &amp; IoT tracking</span></p>
-                <h3><a href="work/slimtrack.html">SlimTrack</a></h3>
-                <p class="subtitle">Real-time GPS and IoT tracking platform, with a backend I built and deployed.</p>
-                <div class="tags"><span class="tag">MQTT</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">Linode</span></div>
-                <div class="project-foot">
-                  <a class="link-arrow" href="work/slimtrack.html">Read the case study
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-                  </a>
-                </div>
-              </div>
-              <div class="breakdown">
-                <div><h4>The challenge</h4><p>Take in a continuous stream of location messages from a cellular module and turn them into answers: where is it now, did it leave the area, where did it go today.</p></div>
-                <div><h4>My contribution</h4><p>The MQTT communication layer, the Node.js and MongoDB backend, live tracking, geofencing with entry/exit alerts, route history and trip summaries.</p></div>
-                <div class="wide"><h4>Architecture</h4>
-                  <p class="chain" aria-label="nRF9161 DK over cellular MQTT to Node.js, MongoDB and the mobile app"><span>nRF9161 DK</span><i>→ cellular · MQTT →</i><span>Node.js</span><i>→</i><span>MongoDB</span><i>→</i><span>Mobile app</span></p>
-                </div>
-                <div class="wide"><h4>Outcome</h4><p>A complete tracking stack, from the device link to the live map, with the full backend deployed on Linode.</p></div>
-              </div>
-            </div>
-          </article>
-
-          <!-- 05 Stethopod -->
-          <article class="project flip reveal">
-            <div class="project-visual">
-              <div class="media phone auto">
-                <img src="assets/img/stethopod-screen-audio.webp" width="720" height="1600" loading="lazy" alt="Stethopod app showing a live audio waveform, sound modes and recording controls">
-              </div>
-              <div class="mini-flow" aria-hidden="true"><span>Stethoscope</span><em>→ BLE audio →</em><span>App</span><em>→</em><span>Cloud</span></div>
-            </div>
-            <div class="project-body">
-              <p class="project-index"><span>05</span><span class="kind">Digital stethoscope app</span></p>
-              <h3><a href="work/stethopod.html">Stethopod</a></h3>
-              <p class="desc">A digital stethoscope mobile application that streams heart and lung sounds to the phone in real time.</p>
-              <ul class="contrib">
-                <li>Real-time audio streaming over BLE with low-latency reconnection</li>
-                <li>Recording and playback management</li>
-                <li>Patient profiles, history and secure cloud storage for medical audio</li>
-              </ul>
-              <div class="project-foot">
-                <div class="tags"><span class="tag">React Native</span><span class="tag">BLE audio</span><span class="tag">Cloud storage</span></div>
-                <a class="link-arrow" href="work/stethopod.html">Read the case study
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <!-- Websites -->
-        <div class="subhead reveal">
-          <h3>Product websites</h3>
-          <p>Designed and built end to end. Both are live.</p>
-        </div>
-        <div class="sites">
-          <article class="site-card reveal">
-            <div class="browser">
-              <div class="browser-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">slimiot.com</span><span class="spacer"></span></div>
-              <img src="assets/img/site-slimiot.webp" width="1600" height="1000" loading="lazy" alt="Homepage of slimiot.com">
-            </div>
-            <div class="meta">
-              <h3><a href="https://slimiot.com" target="_blank" rel="noopener">SlimIOT Technologies</a>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-              </h3>
-              <p>Company website presenting the product suite, company profile and healthcare solutions.</p>
-            </div>
-          </article>
-          <article class="site-card reveal" style="--d:100ms">
-            <div class="browser">
-              <div class="browser-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">dozemate.com</span><span class="spacer"></span></div>
-              <img src="assets/img/site-dozemate.webp" width="1600" height="1000" loading="lazy" alt="Homepage of dozemate.com">
-            </div>
-            <div class="meta">
-              <h3><a href="https://dozemate.com" target="_blank" rel="noopener">Dozemate</a>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-              </h3>
-              <p>Marketing site for the sleep monitor: a responsive, conversion-focused presentation of the product.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= Experience ================= -->
-    <section class="section" id="experience" data-spy>
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Experience</span>
-          <h2>Where I’ve been building.</h2>
-        </div>
-        <div class="timeline">
-          <article class="tl-item reveal">
-            <div class="tl-when">
-              <span>Sep 2026 — Present</span>
-              <span class="now">Current role</span>
-            </div>
-            <div class="tl-what">
-              <h3>Software Developer</h3>
-              <p class="org">Avik TechnoSoft (P) Ltd · AI &amp; web platforms</p>
-              <ul>
-                <li>Building <a href="https://reynav.io/" target="_blank" rel="noopener">REYNAV</a>, an AI platform that helps local businesses get more customers, now live in a pilot with 2 businesses (a salon and a software company).</li>
-                <li>Built a business scan that checks online presence (Google Business Profile, search rankings, reviews) and shows owners exactly where and why they need to improve.</li>
-                <li>Generate AI growth plans with Gemini: step-by-step actions the owner can take to win more customers and increase revenue.</li>
-                <li>Built automated weekly progress reports emailed to owners, plus SMS and WhatsApp campaigns to reach and bring back customers.</li>
-                <li>Integrated booking platforms such as Square and Fresha to connect existing bookings.</li>
-              </ul>
-              <div class="tags"><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">Gemini (Vertex AI)</span><span class="tag">Vercel</span><span class="tag">Google Cloud</span></div>
-            </div>
-          </article>
-          <article class="tl-item reveal">
-            <div class="tl-when">
-              <span>Sep 2025 — Aug 2026</span>
-            </div>
-            <div class="tl-what">
-              <h3>Application Lead</h3>
-              <p class="org"><a href="https://slimiot.com" target="_blank" rel="noopener">SlimIOT Technologies Pvt Ltd</a> · Healthtech &amp; IoT</p>
-              <ul>
-                <li>Led architecture and end-to-end development of React Native apps for healthcare and wearable devices; shipped 4 production apps to Google Play and the Apple App Store.</li>
-                <li>Dozemate deployed in 2 hospitals (JR Hospital, Greater Noida and a cancer hospital in Mathura), with 2 more, including Kailash Hospital, in the pipeline, plus talks with an Indian mattress company.</li>
-                <li>Built BLE communication layers (scan, pairing, reconnection, streaming) and MQTT data pipelines for reliable real-time transfer of health data from devices to app and cloud.</li>
-                <li>Designed cloud-connected device management and multi-device architecture with account-level data aggregation; built real-time monitoring dashboards for live patient and device telemetry.</li>
-                <li>Coordinated firmware, hardware, backend and mobile teams to ship products on cross-functional timelines.</li>
-              </ul>
-              <div class="tags"><span class="tag">React Native</span><span class="tag">BLE</span><span class="tag">MQTT</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">Linode</span></div>
-            </div>
-          </article>
-        </div>
-
-        <div class="edu-head reveal">
-          <h3>Education</h3>
-        </div>
-        <div class="edu">
-          <div class="edu-item reveal"><time>Oct 2023 — Jul 2025</time><h4>Master of Computer Applications (MCA)</h4><p>NIET Greater Noida · CGPA 8.7</p></div>
-          <div class="edu-item reveal" style="--d:80ms"><time>Aug 2020 — Jun 2023</time><h4>Bachelor of Science (B.Sc.)</h4><p>Gurukula Kangri Vishwavidyalaya, Haridwar · CGPA 9.01</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= What I build ================= -->
-    <section class="section" id="services">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">What I build</span>
-          <h2>For teams hiring and founders building.</h2>
-          <p>Bring me in for a full product or a single layer of it.</p>
-        </div>
-        <div class="services reveal">
-          <div class="service">
-            <span class="num">01</span>
-            <h3>Mobile applications</h3>
-            <p>Cross-platform React Native and Expo apps, from device pairing to polished, data-heavy screens.</p>
-            <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span></div>
-          </div>
-          <div class="service">
-            <span class="num">02</span>
-            <h3>Web &amp; AI platforms</h3>
-            <p>Next.js products with Gemini-powered features, third-party integrations, real-time dashboards and marketing sites.</p>
-            <div class="tags"><span class="tag">Next.js</span><span class="tag">Gemini</span></div>
-          </div>
-          <div class="service">
-            <span class="num">03</span>
-            <h3>Backend systems</h3>
-            <p>Node.js APIs, databases, messaging and real-time communication, deployed on Vercel, Google Cloud or Linux servers.</p>
-            <div class="tags"><span class="tag">Node.js</span><span class="tag">Supabase</span><span class="tag">MongoDB</span></div>
-          </div>
-          <div class="service">
-            <span class="num">04</span>
-            <h3>Connected products</h3>
-            <p>The software side of IoT: BLE device integration, MQTT pipelines and live telemetry.</p>
-            <div class="tags"><span class="tag">BLE</span><span class="tag">MQTT</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= Technology ================= -->
-    <section class="section" id="technology">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Technology</span>
-          <h2>The tools behind the work.</h2>
-        </div>
-        <div class="tech-grid reveal">
-          <div class="tech-group"><h3>Mobile</h3><ul><li>React Native</li><li>Expo</li><li>TypeScript</li><li>JavaScript</li><li>Redux</li><li>Android</li></ul></div>
-          <div class="tech-group"><h3>Web &amp; backend</h3><ul><li>Next.js</li><li>React</li><li>Node.js</li><li>Express</li><li>REST APIs</li><li>HTML &amp; CSS</li></ul></div>
-          <div class="tech-group"><h3>Data</h3><ul><li>Supabase</li><li>MongoDB</li><li>MySQL</li></ul></div>
-          <div class="tech-group"><h3>AI &amp; APIs</h3><ul><li>Gemini (Vertex AI)</li><li>Google Business Profile API</li><li>DataForSEO</li><li>Square</li><li>Fresha</li><li>SMS &amp; WhatsApp</li></ul></div>
-          <div class="tech-group"><h3>Connected systems</h3><ul><li>BLE / GATT</li><li>MQTT</li><li>WebSockets</li><li>Device provisioning</li><li>nRF9161</li></ul></div>
-          <div class="tech-group"><h3>Deployment &amp; tools</h3><ul><li>Vercel</li><li>Google Cloud</li><li>Linux</li><li>Linode</li><li>Nginx</li><li>PM2</li><li>Git</li><li>Postman</li><li>C</li><li>Python</li></ul></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= About ================= -->
-    <section class="section" id="about" data-spy>
-      <div class="container about-grid">
-        <figure class="portrait reveal" style="margin:0">
-          <img src="assets/img/mayank.webp" width="640" height="640" loading="lazy" alt="Portrait of Mayank Pratap Singh">
-          <figcaption>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-            India · open to remote work
-          </figcaption>
-        </figure>
-        <div class="about-text">
-          <span class="eyebrow reveal">About</span>
-          <h2 class="reveal" style="margin-top:16px">Software where apps, backends and devices work together.</h2>
-          <div class="prose reveal">
-            <p>I’m Mayank, a React Native and full-stack developer with 1+ years of experience building mobile, web and cloud applications. I’m a <strong>Software Developer at Avik TechnoSoft</strong>, building REYNAV, an AI growth platform for local businesses.</p>
-            <p>Before that I was <strong>Application Lead at SlimIOT Technologies</strong>, where I shipped 4 healthcare and wearable apps with BLE, MQTT and REST APIs: the apps, dashboards and backends that make device data <strong>reliable and useful</strong>. I also contribute to open source, with merged PRs in react-native-ble-manager and the official Pebble app.</p>
-          </div>
-          <dl class="facts reveal">
-            <div class="fact full"><dt>Certifications</dt><dd>Data Structures &amp; Algorithms with Java · React.js · Cloud Computing · MongoDB Data Modeling</dd></div>
-            <div class="fact full"><dt>AI-assisted dev</dt><dd>Cursor · Claude Code · Google Antigravity · ChatGPT</dd></div>
-            <div class="fact full"><dt>Also</dt><dd>Coordinated a technical event with 500+ participants</dd></div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= Process ================= -->
-    <section class="section" id="process">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">How I work</span>
-          <h2>Simple process, no surprises.</h2>
-        </div>
-        <ol class="process">
-          <li class="step reveal"><span class="n">01</span><h3>Understand</h3><p>The product, the users and the constraints, including any device the app needs to talk to.</p></li>
-          <li class="step reveal" style="--d:80ms"><span class="n">02</span><h3>Plan</h3><p>Architecture, data flow, user flows and a delivery plan you can follow.</p></li>
-          <li class="step reveal" style="--d:160ms"><span class="n">03</span><h3>Build</h3><p>Develop, integrate and test in small, visible increments.</p></li>
-          <li class="step reveal" style="--d:240ms"><span class="n">04</span><h3>Launch</h3><p>Deploy, monitor and keep improving after release.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ================= Contact ================= -->
-    <section class="section" id="contact" data-spy>
-      <div class="container">
-        <div class="contact reveal">
-          <div>
-            <span class="eyebrow">Contact</span>
-            <h2>Have a product idea? <span>Let’s build it.</span></h2>
-            <div class="contact-cases">
-              <div class="contact-case"><h3>Looking to hire?</h3><p>I’m open to software engineering opportunities.</p></div>
-              <div class="contact-case"><h3>Building something?</h3><p>I’m available for selected freelance and product work.</p></div>
-            </div>
-            <div class="contact-actions">
-              <a class="btn btn-accent" href="mailto:mayankpratapsingh137@gmail.com">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-                Email me
-              </a>
-              <a class="btn" href="https://www.linkedin.com/in/iammayankpratapsingh/" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-                LinkedIn
-              </a>
-              <a class="btn" href="https://github.com/iammayankpratapsingh" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg>
-                GitHub
-              </a>
-            </div>
-            <div class="contact-lines secondary">
-              <span><a href="mailto:mayankpratapsingh137@gmail.com">mayankpratapsingh137@gmail.com</a> · <a href="tel:+918433277137">+91 84332 77137</a></span>
-              <span><a href="https://drive.google.com/uc?export=download&amp;id=1r7MKGL0CUaSrvBSCrwn0fp562exzR_Bg" target="_blank" rel="noopener">Download résumé (PDF)</a></span>
-            </div>
-          </div>
-
-          <form class="form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
-            <h3>Or send a quick message</h3>
-            <input type="hidden" name="access_key" value="e4c761aa-5fad-4357-884d-6737fd5a92e9">
-            <input type="hidden" name="subject" value="New message from iammayankpratapsingh.github.io">
-            <input type="hidden" name="from_name" value="Portfolio contact form">
-            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <div class="row">
-              <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-              <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-            </div>
-            <div class="field"><label for="f-msg">What are you building, or hiring for?</label><textarea id="f-msg" name="message" required placeholder="A few lines about the product, timeline or role"></textarea></div>
-            <button class="btn btn-accent" type="submit">Send message
-              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-            </button>
-            <p class="form-status" role="status" aria-live="polite"></p>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>© <span data-year>2026</span> Mayank Pratap Singh</p>
-      <nav aria-label="Footer">
-        <a href="https://github.com/iammayankpratapsingh" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/iammayankpratapsingh/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="mailto:mayankpratapsingh137@gmail.com">Email</a>
-        <a href="https://drive.google.com/uc?export=download&amp;id=1r7MKGL0CUaSrvBSCrwn0fp562exzR_Bg" target="_blank" rel="noopener">Résumé</a>
-      </nav>
-    </div>
-  </footer>
-
-  <script src="assets/js/site.js?v=20261119" defer></script>
-</body>
+    </footer>
+    <script src="assets/js/site.js?v=20261228"></script>
+    <script src="assets/js/portfolio.js"></script>
+  </body>
 </html>
