@@ -136,7 +136,17 @@ const BW = (m, first) => {
     mode = 1 - mode;
     BW(mode);
   };
-  document.fonts.ready.then(() => BW(0, true));
+  const startHeadline = () => {
+    BW(0, true);
+    if (!RM) {
+      setTimeout(() => {
+        advanceHeadline();
+        setInterval(advanceHeadline, 2800);
+      }, 1500);
+    }
+  };
+  // The empty headline doesn't request its font until we insert the first word.
+  document.fonts.load("800 100px BG").then(startHeadline, startHeadline);
   addEventListener(
     "scroll",
     () => {
@@ -147,12 +157,6 @@ const BW = (m, first) => {
     },
     { passive: true },
   );
-  if (!RM) {
-    setTimeout(() => {
-      advanceHeadline();
-      setInterval(advanceHeadline, 2800);
-    }, 1500);
-  }
   const txt = [document.getElementById("hlay")];
   S.hero = () => {
     const p = prog(sec);
